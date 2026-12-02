@@ -9,7 +9,7 @@ class DailyReminderScheduler(
 ) {
 
     @Scheduled(
-        cron = "0 15 22 * * *",
+        cron = "0 00 19 * * *",
         zone = "Europe/Skopje"
     )
     fun sendDailyReminders() {

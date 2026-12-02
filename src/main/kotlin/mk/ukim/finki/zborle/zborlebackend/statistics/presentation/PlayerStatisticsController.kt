@@ -18,8 +18,7 @@ class PlayerStatisticsController(
     ): PlayerStatisticsResponse {
         val userId = authentication.name
 
-        val statistics = statisticsService.getStatistics(userId)
-            ?: statisticsService.recalculateStatistics(userId)
+        val statistics = statisticsService.recalculateStatistics(userId)
 
         return statistics.toResponse()
     }
